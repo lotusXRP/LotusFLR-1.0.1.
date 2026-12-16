@@ -21,3 +21,20 @@ export function calculateHealth(nodes) {
   const total = nodes.reduce((sum, node) => sum + node.availability, 0);
   return Math.round(total / nodes.length);
 }
+
+export function readPreference(storage, key, fallback) {
+  try {
+    const value = storage.getItem(key);
+    return value === null ? fallback : JSON.parse(value);
+  } catch {
+    return fallback;
+  }
+}
+
+export function writePreference(storage, key, value) {
+  try {
+    storage.setItem(key, JSON.stringify(value));
+  } catch {
+    // The console remains usable when browser storage is unavailable.
+  }
+}
