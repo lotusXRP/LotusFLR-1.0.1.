@@ -1,33 +1,36 @@
 
 # LotusFLR-1.0.1.
 
-A repository for LotusXRP
+A responsive network operations console for LotusXRP, built with accessible HTML, CSS, JavaScript, and a dependency-free Node server.
 
 ## Features
 
-- Feature 1
-- Feature 2
-- Feature 3
+- Live-style ledger, throughput, fee, and network-health metrics
+- Searchable transaction ledger
+- Validator node and regional availability registry
+- 7, 30, and 90-day activity views
+- Ledger explorer and console preferences
+- Light and dark themes
+- Text report export
+- Responsive desktop and mobile layouts
 
-## Installation
+## Run locally
 
 ```bash
-npm install
-# or
-pip install -e .
+npm start
 ```
 
-## Usage
-
-[Usage examples]
+Open `http://localhost:4173`.
 
 ## Development
 
 ```bash
 npm run dev
-npm run test
+npm test
 npm run lint
 ```
+
+The app uses demo network data and is ready to connect to a live XRPL endpoint through `src/app.js`.
 
 ## Contributing
 
